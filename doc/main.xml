@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE Book SYSTEM "gapdoc.dtd">
+<Book Name="SigmaProps">
+
+<TitlePage>
+  <Title>The <Package>SigmaProps</Package> package</Title>
+  <Subtitle>Algorithms for <M>\sigma</M>-properties of finite groups</Subtitle>
+  <Version>Version 0.0.1-dev</Version>
+  <Author>A. A. Chagochkin</Author>
+  <Date>23 November 2026</Date>
+  <Copyright>&copyright; 2026 A. A. Chagochkin.
+  The package is distributed under the terms of the GNU General Public License,
+  version 2 or later.</Copyright>
+</TitlePage>
+
+<TableOfContents/>
+
+<Body>
+<Chapter Label="intro">
+<Heading>Introduction</Heading>
+
+<Section Label="intro:scope">
+<Heading>Scope</Heading>
+Let <M>\sigma</M> be a partition of the set of all primes. The package will provide
+algorithms for permutation groups that decide <M>\sigma</M>-properties of finite groups
+(<M>\sigma</M>-nilpotency, <M>\sigma</M>-supersolubility and strong
+<M>\sigma</M>-supersolubility), compute the related hypercentres, and find the least
+partitions <M>\sigma</M> for which a group has a given property.
+</Section>
+
+<Section Label="intro:status">
+<Heading>Status</Heading>
+This is a development version without algorithms. Every algorithm enters the package
+only together with the paper that proves its correctness, and its manual entry cites
+that paper.
+</Section>
+
+</Chapter>
+</Body>
+
+<TheIndex/>
+</Book>

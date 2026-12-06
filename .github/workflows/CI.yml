@@ -1,0 +1,35 @@
+# Tests and manual on every push and pull request, with the GAP team's GitHub actions.
+# Check the action versions against https://github.com/gap-actions before the first push.
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    name: GAP ${{ matrix.gap-version }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        gap-version: [ "4.12", "4.13", "4.14", "4.15", "4.16", "master" ]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: gap-actions/setup-gap@v2
+        with:
+          gap-version: ${{ matrix.gap-version }}
+      - uses: gap-actions/build-pkg@v1
+      - uses: gap-actions/run-pkg-tests@v3
+      - uses: gap-actions/run-pkg-tests@v3
+        with:
+          only-needed: true
+
+  manual:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: gap-actions/setup-gap@v2
+      - uses: gap-actions/build-pkg-docs@v1
+        with:
+          use-latex: true

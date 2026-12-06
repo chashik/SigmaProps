@@ -1,0 +1,24 @@
+# built manual (rebuilt by doc/makedoc.g; shipped only in release archives)
+doc/*.aux
+doc/*.bbl
+doc/*.blg
+doc/*.brf
+doc/*.idx
+doc/*.ilg
+doc/*.ind
+doc/*.log
+doc/*.out
+doc/*.pnr
+doc/*.tex
+doc/*.toc
+doc/*.html
+doc/*.css
+doc/*.js
+doc/*.txt
+doc/*.six
+doc/*.lab
+doc/*.pdf
+*.tmp
+
+# link to the local MathJax made by the manual build
+doc/mathjax
