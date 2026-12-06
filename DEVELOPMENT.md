@@ -6,8 +6,9 @@ of finite groups.
 
 ## What may enter
 
-1. **Only algorithms whose correctness is proved in a published paper** (or at least an accepted paper or a preprint).
-   The manual entry of every function names the paper and the statement (theorem, lemma) it rests on.
+1. **Only algorithms whose correctness is proved in a paper**: published, accepted, submitted, or a finished
+   manuscript of the authors. The manual entry of every function names the paper and the statement (theorem, lemma) it
+   rests on; a release (0.1.0, 1.0.0) follows the submission of its paper.
 2. **The papers carry no code.** Each paper describes an algorithm briefly through the criterion it rests on; this
    package is where the code is published.
 3. **Names** follow the GAP conventions: operations and attributes in CamelCase (`IsSigmaNilpotent`,
@@ -18,8 +19,8 @@ of finite groups.
 
 | release | paper | functions (working names) |
 |---|---|---|
-| 0.1 | A. A. Chagochkin, V. I. Murashka, *Recognising strongly σ-supersoluble permutation groups without a chief series* (submitted to Vestsi NAN Belarusi, Physics and Mathematics Series) | test of strong σ-supersolubility without a chief series; the σ-nilpotent residual as the intersection of the subgroups O^{σi}(G) |
-| 1.0 | a second paper on the two classes of σ-supersoluble groups (in preparation) | least partitions σ, tests for all σ at once, the supersoluble hypercentre, recognition of σ-supersoluble groups |
+| 0.1 | A. A. Chagochkin, V. I. Murashka, *Recognising σ-supersoluble permutation groups: a criterion without a chief series and least partitions* (manuscript, to be submitted to Vestsi NAN Belarusi, Physics and Mathematics Series) | strong σ-supersolubility without a chief series; least partitions for both classes; the supersoluble hypercentre; the σ-nilpotent residual |
+| 1.0 | a second paper on the two classes of σ-supersoluble groups (in preparation) | one recognition for both classes once they are shown to coincide; tests through Sylow subgroups |
 
 ## Tests
 

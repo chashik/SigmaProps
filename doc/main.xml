@@ -5,9 +5,9 @@
 <TitlePage>
   <Title>The <Package>SigmaProps</Package> package</Title>
   <Subtitle>Algorithms for <M>\sigma</M>-properties of finite groups</Subtitle>
-  <Version>Version 0.0.1-dev</Version>
+  <Version>Version 0.1.0-dev</Version>
   <Author>A. A. Chagochkin</Author>
-  <Date>23 November 2026</Date>
+  <Date>7 December 2026</Date>
   <Copyright>&copyright; 2026 A. A. Chagochkin.
   The package is distributed under the terms of the GNU General Public License,
   version 2 or later.</Copyright>
@@ -29,12 +29,130 @@ partitions <M>\sigma</M> for which a group has a given property.
 </Section>
 
 <Section Label="intro:status">
-<Heading>Status</Heading>
-This is a development version without algorithms. Every algorithm enters the package
-only together with the paper that proves its correctness, and its manual entry cites
-that paper.
+<Heading>Status and references</Heading>
+Every function rests on a proof, named in its manual entry:
+<List>
+<Item>[CM] A. A. Chagochkin, V. I. Murashka, <E>Recognising <M>\sigma</M>-supersoluble
+permutation groups: a criterion without a chief series and least partitions</E>
+(manuscript, 2026);</Item>
+<Item>[Mu] V. I. Murashka, <E>Computing <M>\sigma</M>-properties of finite groups in
+polynomial time</E>, Comm. Algebra 53 (2025), no. 12.</Item>
+</List>
+A partition <M>\sigma</M> is given as a list of pairwise disjoint lists of primes whose
+union contains the prime divisors of <M>|G|</M>; primes outside <M>\pi(G)</M> are
+ignored, since only the trace of <M>\sigma</M> on <M>\pi(G)</M> matters [CM, Section 1].
+For the partition into single primes, strongly <M>\sigma</M>-supersoluble groups are
+exactly the supersoluble groups.
 </Section>
 
+</Chapter>
+
+<Chapter Label="supersol">
+<Heading><M>\sigma</M>-supersoluble groups</Heading>
+
+<Section Label="supersol:defs">
+<Heading>Definitions</Heading>
+A chief factor <M>F</M> of <M>G</M> is <M>\sigma</M>-central if
+<M>F \rtimes (G/C_G(F))</M> is <M>\sigma</M>-primary. A group is
+<E><M>\sigma</M>-supersoluble</E> if every chief factor that is not
+<M>\sigma</M>-central is cyclic, and <E>strongly <M>\sigma</M>-supersoluble</E> if every
+chief factor below its <M>\sigma</M>-nilpotent residual is cyclic. Every strongly
+<M>\sigma</M>-supersoluble group is <M>\sigma</M>-supersoluble.
+</Section>
+
+<Section Label="supersol:funcs">
+<Heading>Functions</Heading>
+
+<ManSection>
+<Func Name="SigmaNilpotentResidual" Arg="G, sigma"/>
+<Description>
+returns the <M>\sigma</M>-nilpotent residual of <A>G</A>, the least normal subgroup
+with a <M>\sigma</M>-nilpotent quotient, by [Mu, Algorithm 2].
+<Example><![CDATA[
+gap> G := SmallGroup( 54, 6 );;   # the holomorph of C9
+gap> Size( SigmaNilpotentResidual( G, [ [ 2 ], [ 3 ] ] ) );
+9
+]]></Example>
+</Description>
+</ManSection>
+
+<ManSection>
+<Func Name="IsStronglySigmaSupersoluble" Arg="G, sigma"/>
+<Description>
+returns <K>true</K> if <A>G</A> is strongly <M>\sigma</M>-supersoluble. The test needs no
+chief series and no centralisers: <A>G</A> is strongly <M>\sigma</M>-supersoluble if and
+only if its <M>\sigma</M>-nilpotent residual <M>D</M> is nilpotent and
+<M>G'G^{p-1}</M> acts nilpotently on the Sylow <M>p</M>-subgroup of <M>D</M> for every
+prime <M>p</M> [CM, Theorem 2, Algorithm 1].
+<Example><![CDATA[
+gap> IsStronglySigmaSupersoluble( SymmetricGroup( 3 ), [ [ 2 ], [ 3 ] ] );
+true
+gap> IsStronglySigmaSupersoluble( AlternatingGroup( 4 ), [ [ 2 ], [ 3 ] ] );
+false
+]]></Example>
+</Description>
+</ManSection>
+
+<ManSection>
+<Func Name="IsSigmaSupersoluble" Arg="G, sigma"/>
+<Description>
+returns <K>true</K> if <A>G</A> is <M>\sigma</M>-supersoluble, by comparing <M>\sigma</M>
+with <Ref Attr="LeastSigmaSupersolublePartition"/> [CM, Theorem 3]. The partition is
+stored, so further questions about the same group are answered at once.
+<Example><![CDATA[
+gap> G := DirectProduct( AlternatingGroup( 5 ),
+>      Image( IsomorphismPermGroup( SmallGroup( 203, 1 ) ) ) );;
+gap> IsSigmaSupersoluble( G, [ [ 2, 3, 5 ], [ 7 ], [ 29 ] ] );
+true
+gap> IsSigmaSupersoluble( G, [ [ 2 ], [ 3 ], [ 5 ], [ 7 ], [ 29 ] ] );
+false
+]]></Example>
+</Description>
+</ManSection>
+
+<ManSection>
+<Attr Name="LeastSigmaSupersolublePartition" Arg="G"/>
+<Description>
+returns the least partition of <M>\pi(G)</M> for which <A>G</A> is
+<M>\sigma</M>-supersoluble: the connected components of the hypergraph on
+<M>\pi(G)</M> whose edges are the sets <M>\pi(F) \cup \pi(G/C_G(F))</M> for the noncyclic
+chief factors <M>F</M>. <A>G</A> is <M>\sigma</M>-supersoluble exactly for the partitions
+coarser than this one [CM, Theorem 3, Algorithm 3].
+<Example><![CDATA[
+gap> LeastSigmaSupersolublePartition( G );
+[ [ 2, 3, 5 ], [ 7 ], [ 29 ] ]
+]]></Example>
+</Description>
+</ManSection>
+
+<ManSection>
+<Attr Name="LeastStronglySigmaSupersolublePartition" Arg="G"/>
+<Description>
+returns the least partition of <M>\pi(G)</M> for which <A>G</A> is strongly
+<M>\sigma</M>-supersoluble: the least partition for which <M>G/Z_{\mathfrak U}(G)</M> is
+<M>\sigma</M>-nilpotent [Mu, Theorem 3(1)], with the primes dividing only
+<M>|Z_{\mathfrak U}(G)|</M> as one-element classes [CM, Theorem 4, Algorithm 4].
+<Example><![CDATA[
+gap> LeastStronglySigmaSupersolublePartition( G );
+[ [ 2, 3, 5 ], [ 7 ], [ 29 ] ]
+]]></Example>
+</Description>
+</ManSection>
+
+<ManSection>
+<Attr Name="SupersolubleHypercentre" Arg="G"/>
+<Description>
+returns <M>Z_{\mathfrak U}(G)</M>, the largest normal subgroup of <A>G</A> all of whose
+<A>G</A>-chief factors are cyclic. It is computed layer by layer, each layer being the
+product of the minimal normal subgroups of prime order of the quotient by the previous one.
+<Example><![CDATA[
+gap> Size( SupersolubleHypercentre( G ) );
+203
+]]></Example>
+</Description>
+</ManSection>
+
+</Section>
 </Chapter>
 </Body>
 

@@ -28,7 +28,8 @@ to check examples, test conjectures and reproduce the computations of the papers
 open problems on classes and formations of finite groups posed in the Gomel school. The aim is inclusion in the GAP
 distribution.
 
-**Status:** development version 0.0.1-dev, no algorithms yet. The roadmap and the rules for what may enter are in
+**Status:** development version 0.1.0-dev: recognition of σ-supersoluble and strongly σ-supersoluble groups, their
+least partitions, the supersoluble hypercentre and the σ-nilpotent residual (see the manual). The roadmap and the rules for what may enter are in
 [DEVELOPMENT.md](DEVELOPMENT.md).
 
 ## Layout
