@@ -4,6 +4,30 @@ A GAP package: algorithms for σ-properties of finite groups (σ-nilpotent, σ-s
 σ-supersoluble groups, their hypercentres, least partitions σ). Every algorithm rests on a published proof, cited in
 its manual entry.
 
+## Why SigmaProps
+
+The σ-method of A. N. Skiba studies a finite group with respect to a partition σ of the set of all primes: for the
+partition into single primes it gives back nilpotent, soluble and supersoluble groups, and for σ = {π, π′} the theory of
+π-separable groups, so that many classical results become special cases of one theory. The method grew out of the Gomel
+school of finite group theory, whose central subject is classes and formations of finite groups, and is now developed
+by several groups in Belarus, China, Spain, Italy and elsewhere.
+
+Most of this theory is structural. Its computational side is young: V. I. Murashka asked which σ-properties of a
+permutation group can be checked in polynomial time for a given σ, and for which of them the least suitable partition σ
+can be found (Problem 1 in *Computing σ-properties of finite groups in polynomial time*, Comm. Algebra, 2025); further
+open problems on σ-properties are listed in A. N. Skiba's survey (Commun. Math. Stat. 4 (2016), §7). SigmaProps
+is meant to collect algorithms that answer such questions:
+
+* **recognition** of σ-nilpotent, σ-supersoluble and strongly σ-supersoluble groups for a given σ, by criteria that
+  avoid the expensive steps (chief series, centralisers of chief factors) where the theory allows;
+* **least partitions** σ for which a group has a given σ-property, and the corresponding tests for all σ at once;
+* **subgroups** attached to these classes (σ-nilpotent residual, supersoluble and σ-hypercentres).
+
+Every function rests on a published proof, named in its manual entry, so the package can be used both to compute and
+to check examples, test conjectures and reproduce the computations of the papers. Later releases will turn to further
+open problems on classes and formations of finite groups posed in the Gomel school. The aim is inclusion in the GAP
+distribution.
+
 **Status:** development version 0.0.1-dev, no algorithms yet. The roadmap and the rules for what may enter are in
 [DEVELOPMENT.md](DEVELOPMENT.md).
 
