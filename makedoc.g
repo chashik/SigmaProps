@@ -1,7 +1,7 @@
 #############################################################################
 ##
-##  makedoc.g: builds the manual with GAPDoc (run from the package directory:
-##  gap -q makedoc.g </dev/null   or   gap -q doc/makedoc.g from the root)
+##  makedoc.g: builds the manual in doc/ with GAPDoc. Run from the package
+##  directory:  gap -q makedoc.g </dev/null
 ##
 LoadPackage( "GAPDoc" );
 dir := DirectoriesPackageLibrary( "SigmaProps", "doc" )[1];

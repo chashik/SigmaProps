@@ -14,7 +14,7 @@ its manual entry.
 | `PackageInfo.g` | package metadata (GAP reads it to find and load the package) |
 | `init.g`, `read.g` | load the declarations (`gap/*.gd`), then the implementations (`gap/*.gi`) |
 | `gap/` | the code |
-| `doc/` | the manual: `main.xml` (GAPDoc), built by `doc/makedoc.g` |
+| `doc/` | the manual: `main.xml` (GAPDoc), built by `makedoc.g` |
 | `tst/` | tests: `testall.g` runs every `*.tst` file |
 | `.github/workflows/CI.yml` | tests and the manual on every push (GitHub Actions) |
 | `LICENSE` | GNU GPL version 2 (the package is GPL-2.0-or-later) |
@@ -32,7 +32,7 @@ gap> LoadPackage("SigmaProps");
 ```
 gap -q -c 'if ValidatePackageInfo("PackageInfo.g") then QuitGap(0); fi; QuitGap(1);' </dev/null
 gap -q --packagedirs .. tst/testall.g </dev/null
-gap -q --packagedirs .. doc/makedoc.g </dev/null
+gap -q --packagedirs .. makedoc.g </dev/null
 ```
 
 ## Licence
