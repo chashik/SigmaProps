@@ -1,10 +1,10 @@
-# SigmaProps
+# Sigmatica
 
 A GAP package: algorithms for σ-properties of finite groups (σ-nilpotent, σ-supersoluble and strongly
 σ-supersoluble groups, their hypercentres, least partitions σ). Every algorithm rests on a published proof, cited in
 its manual entry.
 
-## Why SigmaProps
+## Why Sigmatica
 
 The σ-method of A. N. Skiba studies a finite group with respect to a partition σ of the set of all primes: for the
 partition into single primes it gives back nilpotent, soluble and supersoluble groups, and for σ = {π, π′} the theory of
@@ -15,7 +15,7 @@ by several groups in Belarus, China, Spain, Italy and elsewhere.
 Most of this theory is structural. Its computational side is young: V. I. Murashka asked which σ-properties of a
 permutation group can be checked in polynomial time for a given σ, and for which of them the least suitable partition σ
 can be found (Problem 1 in *Computing σ-properties of finite groups in polynomial time*, Comm. Algebra, 2025); further
-open problems on σ-properties are listed in A. N. Skiba's survey (Commun. Math. Stat. 4 (2016), §7). SigmaProps
+open problems on σ-properties are listed in A. N. Skiba's survey (Commun. Math. Stat. 4 (2016), §7). Sigmatica
 is meant to collect algorithms that answer such questions:
 
 * **recognition** of σ-nilpotent, σ-supersoluble and strongly σ-supersoluble groups for a given σ, by criteria that
@@ -48,8 +48,8 @@ least partitions, the supersoluble hypercentre and the σ-nilpotent residual (se
 ## Using it from a checkout
 
 ```
-gap --packagedirs <folder containing SigmaProps>   # or place the folder in ~/.gap/pkg/
-gap> LoadPackage("SigmaProps");
+gap --packagedirs <folder containing Sigmatica>   # or place the folder in ~/.gap/pkg/
+gap> LoadPackage("Sigmatica");
 ```
 
 ## Checks before a commit

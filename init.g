@@ -1,5 +1,5 @@
 #############################################################################
 ##
-##  init.g for SigmaProps: declarations
+##  init.g for Sigmatica: declarations
 ##
-ReadPackage( "SigmaProps", "gap/SigmaProps.gd" );
+ReadPackage( "Sigmatica", "gap/Sigmatica.gd" );

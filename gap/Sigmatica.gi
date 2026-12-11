@@ -1,6 +1,6 @@
 #############################################################################
 ##
-##  SigmaProps.gi: implementations
+##  Sigmatica.gi: implementations
 ##
 ##  [CM] A. A. Chagochkin, V. I. Murashka, Recognising sigma-supersoluble
 ##       permutation groups: a criterion without a chief series and least

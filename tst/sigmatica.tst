@@ -1,6 +1,6 @@
-# Tests of SigmaProps: worked examples, then every function against an
+# Tests of Sigmatica: worked examples, then every function against an
 # implementation from the definitions on all groups of order at most 60.
-gap> START_TEST( "sigmaprops.tst" );
+gap> START_TEST( "sigmatica.tst" );
 
 # the tests use the Small Groups library, which the package itself does not need
 gap> LoadPackage( "smallgrp", false );
@@ -81,4 +81,4 @@ gap> for n in [ 2 .. 60 ] do for k in [ 1 .. NumberSmallGroups( n ) ] do
 >   od; od; od;
 gap> [ groups, pairs, bad ];
 [ 311, 591, 0 ]
-gap> STOP_TEST( "sigmaprops.tst" );
+gap> STOP_TEST( "sigmatica.tst" );

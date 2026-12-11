@@ -1,6 +1,6 @@
 #############################################################################
 ##
-##  PackageInfo.g for the package `SigmaProps'
+##  PackageInfo.g for the package `Sigmatica'
 ##
 ##  Placeholders to fill before the first release:
 ##  the authors' full first names, and a maintainer with an e-mail
@@ -8,7 +8,7 @@
 ##
 SetPackageInfo( rec(
 
-PackageName := "SigmaProps",
+PackageName := "Sigmatica",
 Subtitle := "Algorithms for sigma-properties of finite groups",
 Version := "0.1.0-dev",
 Date := "07/12/2026", # dd/mm/yyyy format
@@ -27,10 +27,10 @@ Persons := [
 
 SourceRepository := rec(
     Type := "git",
-    URL := "https://github.com/chashik/SigmaProps",
+    URL := "https://github.com/chashik/Sigmatica",
 ),
 IssueTrackerURL := Concatenation( ~.SourceRepository.URL, "/issues" ),
-PackageWWWHome  := "https://chashik.github.io/SigmaProps/",
+PackageWWWHome  := "https://chashik.github.io/Sigmatica/",
 PackageInfoURL  := Concatenation( ~.PackageWWWHome, "PackageInfo.g" ),
 README_URL      := Concatenation( ~.PackageWWWHome, "README.md" ),
 ArchiveURL      := Concatenation( ~.SourceRepository.URL,
@@ -40,13 +40,13 @@ ArchiveURL      := Concatenation( ~.SourceRepository.URL,
 ArchiveFormats := ".tar.gz",
 
 AbstractHTML :=
-  "The <span class=\"pkgname\">SigmaProps</span> package provides algorithms \
+  "The <span class=\"pkgname\">Sigmatica</span> package provides algorithms \
 for sigma-properties of finite groups (sigma-nilpotent, sigma-supersoluble and \
 strongly sigma-supersoluble groups, hypercentres and least partitions), each \
 resting on a published proof.",
 
 PackageDoc := rec(
-  BookName  := "SigmaProps",
+  BookName  := "Sigmatica",
   ArchiveURLSubset := ["doc"],
   HTMLStart := "doc/chap0_mj.html",
   PDFFile   := "doc/manual.pdf",

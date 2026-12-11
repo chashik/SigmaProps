@@ -1,6 +1,6 @@
 #############################################################################
 ##
-##  SigmaProps.gd: declarations
+##  Sigmatica.gd: declarations
 ##
 ##  A partition sigma is given as a list of pairwise disjoint lists of primes
 ##  whose union contains the prime divisors of the order of the group; primes

@@ -4,8 +4,8 @@
 ##  directory:  gap -q makedoc.g </dev/null
 ##
 LoadPackage( "GAPDoc" );
-dir := DirectoriesPackageLibrary( "SigmaProps", "doc" )[1];
-MakeGAPDocDoc( dir, "main", [ ], "SigmaProps", "MathJax" );
+dir := DirectoriesPackageLibrary( "Sigmatica", "doc" )[1];
+MakeGAPDocDoc( dir, "main", [ ], "Sigmatica", "MathJax" );
 CopyHTMLStyleFiles( dir );
-GAPDocManualLab( "SigmaProps" );
+GAPDocManualLab( "Sigmatica" );
 QUIT;

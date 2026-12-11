@@ -1,5 +1,5 @@
 #############################################################################
 ##
-##  read.g for SigmaProps: implementations
+##  read.g for Sigmatica: implementations
 ##
-ReadPackage( "SigmaProps", "gap/SigmaProps.gi" );
+ReadPackage( "Sigmatica", "gap/Sigmatica.gi" );

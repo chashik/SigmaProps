@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE Book SYSTEM "gapdoc.dtd">
-<Book Name="SigmaProps">
+<Book Name="Sigmatica">
 
 <TitlePage>
-  <Title>The <Package>SigmaProps</Package> package</Title>
+  <Title>The <Package>Sigmatica</Package> package</Title>
   <Subtitle>Algorithms for <M>\sigma</M>-properties of finite groups</Subtitle>
   <Version>Version 0.1.0-dev</Version>
   <Author>A. A. Chagochkin</Author>

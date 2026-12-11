@@ -1,6 +1,6 @@
-# Developing SigmaProps
+# Developing Sigmatica
 
-SigmaProps is a GAP package with algorithms for σ-properties of finite groups. It is developed at Francisk Skorina
+Sigmatica is a GAP package with algorithms for σ-properties of finite groups. It is developed at Francisk Skorina
 Gomel State University as part of a PhD project on algorithmic and structural aspects of the theory of σ-properties
 of finite groups.
 
@@ -42,7 +42,7 @@ https://docs.gap-system.org/doc/ref/chap76.html.
   `License` and included as a file; a manual for all user-facing functions, built and included, with working
   examples; a non-trivial test suite named by `TestFile`; tests pass with all distributed packages loaded and with only
   the needed ones; load without errors or warnings and without changing the behaviour of GAP or other packages.
-- **After acceptance** a maintainer adds `packages/SigmaProps/meta.json` to PackageDistro; later releases are picked up
+- **After acceptance** a maintainer adds `packages/Sigmatica/meta.json` to PackageDistro; later releases are picked up
   from `PackageInfoURL`. Every release must increase the version.
 - Formal refereeing ("accepted" status) is no longer run (PackageDistro README); the goal is distribution with GAP.
 
